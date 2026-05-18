@@ -1,0 +1,11 @@
+﻿git : fatal: unable to access 'https://github.com/gitgit919/fap
+iao.git/': Failed to connect to github.com port 443 after 21084
+ ms: Could not connect to server
+所在位置 行:1 字符: 5
++ & { git push origin master 2>&1 | Out-File -FilePath push_out
+put.txt  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (fatal: unable t.. 
+   .nnect to server:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
